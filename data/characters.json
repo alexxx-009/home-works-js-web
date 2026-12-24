@@ -1,22 +1,6 @@
 [
-  {
-    "name": "Naruto Uzumaki",
-    "age": 17,
-    "person_photo": "https://i.pravatar.cc/250?img=12"
-  },
-  {
-    "name": "Sasuke Uchiha",
-    "age": 17,
-    "person_photo": "https://i.pravatar.cc/250?img=33"
-  },
-  {
-    "name": "Sakura Haruno",
-    "age": 17,
-    "person_photo": "https://i.pravatar.cc/250?img=47"
-  },
-  {
-    "name": "Kakashi Hatake",
-    "age": 31,
-    "person_photo": "https://i.pravatar.cc/250?img=60"
-  }
+  { "name": "Сергей Духота", "age": 53, "person_photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNna6HWj9QVWAJvlQqVutSi4Hiu5a1AYgkwmncVIgPjm6jWnltzQgFz08&s=10" },
+  { "name": "Дима Масленников", "age": 32, "person_photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEmut1MRq-MegaxBQjj2Vw0q7Lgl1sLiVPIzQ3bmhvpA&s=10https://placehold.co/250x250?text=Dima" },
+  { "name": "Миша Литвин", "age": 27, "person_photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaqiFzYvmqyGqesoh65pSEFYM39lBhmliF5JT9eIEn_A&s=10" },
+  { "name": "Джейсон Стэтхэм", "age": 59, "person_photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf28UkzusAZd6e_zDQOvS01EK7fpxZx9j42KqHSU3BUw&s=10" }
 ]
