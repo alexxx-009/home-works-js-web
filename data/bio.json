@@ -1,0 +1,7 @@
+{
+  "name": "Your Name",
+  "age": 18,
+  "city": "Bishkek",
+  "hobbies": ["programming", "music", "sport"],
+  "skills": ["HTML", "CSS", "JavaScript"]
+}

@@ -1,17 +1,22 @@
 [
   {
-    "name": "",
-    "age": 0,
-    "photo": "url"
+    "name": "Naruto Uzumaki",
+    "age": 17,
+    "person_photo": "https://i.pravatar.cc/250?img=12"
   },
   {
-    "name": "",
-    "age": 0,
-    "photo": "url"
+    "name": "Sasuke Uchiha",
+    "age": 17,
+    "person_photo": "https://i.pravatar.cc/250?img=33"
   },
   {
-    "name": "",
-    "age": 0,
-    "photo": "url"
+    "name": "Sakura Haruno",
+    "age": 17,
+    "person_photo": "https://i.pravatar.cc/250?img=47"
+  },
+  {
+    "name": "Kakashi Hatake",
+    "age": 31,
+    "person_photo": "https://i.pravatar.cc/250?img=60"
   }
 ]
