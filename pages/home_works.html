@@ -112,6 +112,32 @@
     </div>
 </div>
 
+<div class="gmail_block">
+    <div class="container">
+        <h3>Registration form</h3>
+        <form class="form_gmail" id="user_form" novalidate>
+            <input type="text" name="name" placeholder="Name">
+            <input type="email" name="email" placeholder="Email">
+            <input type="password" name="password" placeholder="Password">
+            <input type="number" name="age" placeholder="Age">
+            <select name="gender" style="width: 350px; height: 50px; font-size: 20px; background: black; color: var(--orange); border: 2px solid var(--orange);">
+                <option value="">Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+            <label>
+                <input type="checkbox" name="agree" style="width: auto; height: auto;">
+                Согласен на обработку данных
+            </label>
+            <div>
+                <button class="btn" type="submit" value="json">Отправить JSON</button>
+                <button class="btn" type="submit" value="formdata">Отправить FormData</button>
+            </div>
+            <span class="checker" id="form_result"></span>
+        </form>
+    </div>
+</div>
+
 </body>
 <script src="../js/home_works.js"></script>
 <script src="../js/modal.js"></script>

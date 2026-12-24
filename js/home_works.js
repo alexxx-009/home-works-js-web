@@ -166,3 +166,68 @@ const getBio = async () => {
 }
 
 getBio()
+
+
+
+
+const userForm = document.querySelector('#user_form')
+const formResult = document.querySelector('#form_result')
+
+const POST_URL = 'https://jsonplaceholder.typicode.com/posts'
+
+const showMessage = (text, color) => {
+    formResult.textContent = text
+    formResult.style.color = color
+}
+
+const validateForm = ({ name, email, password, age, gender, agree }) => {
+    if (!name.value.trim()) return 'Введите имя'
+    if (!email.value.trim() || !email.validity.valid) return 'Введите правильный email'
+    if (password.value.trim().length < 6) return 'Пароль должен быть не короче 6 символов'
+    const years = Number(age.value)
+    if (!Number.isInteger(years) || years < 1 || years > 120) return 'Введите возраст от 1 до 120'
+    if (!gender.value) return 'Выберите пол'
+    if (!agree.checked) return 'Дайте согласие на обработку данных'
+    return ''
+}
+
+const sendData = async (type) => {
+    const formData = new FormData(userForm)
+
+    const options = type === 'json'
+        ? {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(Object.fromEntries(formData))
+        }
+        : { method: 'POST', body: formData }
+
+    const response = await fetch(POST_URL, options)
+    if (!response.ok) throw new Error(`Ошибка сервера: ${response.status}`)
+    return response.json()
+}
+
+if (userForm) {
+    userForm.onsubmit = async (event) => {
+        event.preventDefault()
+
+        const error = validateForm(userForm.elements)
+        if (error) return showMessage(error, 'red')
+
+        const buttons = userForm.querySelectorAll('button')
+        buttons.forEach((button) => button.disabled = true)
+        showMessage('Отправка...', 'white')
+
+        try {
+            const data = await sendData(event.submitter.value)
+            console.log(data)
+            showMessage('Данные отправлены', 'green')
+            userForm.reset()
+        } catch (error) {
+            console.log(error)
+            showMessage('Не удалось отправить данные. Проверьте интернет и попробуйте снова', 'red')
+        } finally {
+            buttons.forEach((button) => button.disabled = false)
+        }
+    }
+}
